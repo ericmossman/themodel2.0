@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Week 14 — Model vs Vegas</title>
+  <title>Week 15 — Model vs Vegas</title>
   <meta name="robots" content="noindex" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -203,15 +203,15 @@
 <body>
   <header>
     <div class="nav">
-      <div class="brand">Week Fourteen <span>/</span> Model</div>
+      <div class="brand">Week Fifteen <span>/</span> Model</div>
       <div class="status"><span class="live-dot" id="dot"></span><b id="feed">Connecting</b> · view only</div>
     </div>
   </header>
 
   <section class="hero">
-    <div class="kicker">2026 NFL Season · Week 14</div>
+    <div class="kicker">2026 NFL Season · Week 15</div>
     <h1>The Model versus.<br /><em>the live board.</em></h1>
-    <p class="lede">Week 14 NFL matchups. Risk adjusted prediction model.</p>
+    <p class="lede">Week 15 NFL matchups. Risk adjusted prediction model.</p>
     <div class="meta">
       <div>SPREADS - ESPN</div>
     </div>
@@ -242,21 +242,22 @@
 
   <script>
     const GAMES = [
-      { id: "401873109", away: "Vikings", home: "Patriots", i13: 7.22, model: "Vikings", snap: "MIN -5.5" },
-      { id: "401873110", away: "Falcons", home: "Browns", i13: -3.23, model: "Browns", snap: "CLE -4.5" },
-      { id: "401873111", away: "Bears", home: "Dolphins", i13: 14.41, model: "Bears", snap: "CHI -16.5" },
-      { id: "401873112", away: "Broncos", home: "Jets", i13: 6.07, model: "Broncos", snap: "DEN -3" },
-      { id: "401873113", away: "Texans", home: "Commanders", i13: 2.15, model: "Texans", snap: "HOU -2.5" },
-      { id: "401873114", away: "Colts", home: "Eagles", i13: -3.97, model: "Eagles", snap: "PHI -3" },
-      { id: "401873115", away: "Saints", home: "Panthers", i13: -6.31, model: "Panthers", snap: "CAR -5.5" },
-      { id: "401873116", away: "Buccaneers", home: "Ravens", i13: 6.44, model: "Buccaneers", snap: "BAL -2.5" },
-      { id: "401873117", away: "Titans", home: "Lions", i13: -11.65, model: "Lions", snap: "DET -8.5" },
-      { id: "401873119", away: "Chiefs", home: "Bengals", i13: 11.06, model: "Chiefs", snap: "KC -3" },
-      { id: "401873118", away: "Chargers", home: "Raiders", i13: -5.92, model: "Raiders", snap: "LV -3.5" },
-      { id: "401873120", away: "Rams", home: "49ers", i13: -2.04, model: "49ers", snap: "SF -5.5" },
-      { id: "401873121", away: "Giants", home: "Seahawks", i13: -2.40, model: "Seahawks", snap: "SEA -7" },
-      { id: "401873122", away: "Bills", home: "Packers", i13: 5.68, model: "Bills", snap: "BUF -2.5" },
-      { id: "401873123", away: "Steelers", home: "Jaguars", i13: -2.23, model: "Jaguars", snap: "JAX -6.5" }
+      { id: "401873124", away: "49ers", home: "Chargers", i13: 15.42, model: "49ers", snap: "SF -10.5" },
+      { id: "401873125", away: "Seahawks", home: "Eagles", i13: 10.23, model: "Seahawks", snap: "SEA -11.5" },
+      { id: "401873126", away: "Bears", home: "Bills", i13: -2.38, model: "Bills", snap: "BUF -2.5" },
+      { id: "401873127", away: "Falcons", home: "Commanders", i13: -6.14, model: "Commanders", snap: "WSH -5.5" },
+      { id: "401873128", away: "Ravens", home: "Steelers", i13: -7.19, model: "Steelers", snap: "PIT -2.5" },
+      { id: "401873129", away: "Bengals", home: "Panthers", i13: 2.26, model: "Bengals", snap: "CIN -3.5" },
+      { id: "401873130", away: "Browns", home: "Giants", i13: -4.97, model: "Giants", snap: "NYG -3" },
+      { id: "401873131", away: "Colts", home: "Titans", i13: -0.55, model: "Titans", snap: "TEN -1.5" },
+      { id: "401873132", away: "Jaguars", home: "Texans", i13: 5.00, model: "Jaguars", snap: "HOU -3.5" },
+      { id: "401873133", away: "Dolphins", home: "Packers", i13: -9.61, model: "Packers", snap: "GB -13.5" },
+      { id: "401873134", away: "Saints", home: "Buccaneers", i13: -7.43, model: "Buccaneers", snap: "TB -6.5" },
+      { id: "401873135", away: "Jets", home: "Cardinals", i13: 4.37, model: "Jets", snap: "NYJ -3.5" },
+      { id: "401873136", away: "Cowboys", home: "Rams", i13: -7.31, model: "Rams", snap: "LAR -3.5" },
+      { id: "401873137", away: "Broncos", home: "Raiders", i13: 5.04, model: "Broncos", snap: "DEN -6.5" },
+      { id: "401873138", away: "Lions", home: "Vikings", i13: 0.66, model: "Lions", snap: "MIN -3.5" },
+      { id: "401873139", away: "Patriots", home: "Chiefs", i13: -15.48, model: "Chiefs", snap: "KC -10.5" }
     ];
 
     const ABBR_TO_NAME = {
@@ -328,7 +329,7 @@
 
     render(null, false);
 
-    fetch("https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?week=14&seasontype=2")
+    fetch("https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?week=15&seasontype=2")
       .then(r => r.json())
       .then(data => {
         const map = {};
